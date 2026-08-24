@@ -1,0 +1,218 @@
+{
+  "network_calls": [
+    {
+      "url": "http://localhost:5175/src/pages/JobsPage.jsx",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5175/src/pages/WorkersPage.jsx",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5175/src/pages/SchedulerPage.jsx?t=1787320562406",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5175/src/pages/DlqPage.jsx",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5175/src/components/StatCard.jsx",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5175/src/components/StatusBadge.jsx",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/organizations",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/workers?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/dead-letter-queue?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/organizations",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/projects?organization_id=91d9c340-8f4f-418a-ad27-2ae80a5ad54a",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/workers?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/dead-letter-queue?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/workers/a974c0ae-66c1-4643-9265-855434fee921/health",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/organizations",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/queues?project_id=fcd8bf41-c4b6-4f61-b9e1-256150b3b757",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/workers?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/jobs?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/organizations",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/dead-letter-queue?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/workers?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/workers/a974c0ae-66c1-4643-9265-855434fee921/health",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/jobs?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/dead-letter-queue?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/jobs?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/workers/a974c0ae-66c1-4643-9265-855434fee921/health",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/dead-letter-queue?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/jobs?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/dead-letter-queue?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/workers/a974c0ae-66c1-4643-9265-855434fee921/health",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/jobs?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/dead-letter-queue?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/jobs?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/dead-letter-queue?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/jobs?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/jobs?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/organizations",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/workers?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/dead-letter-queue?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/projects?organization_id=91d9c340-8f4f-418a-ad27-2ae80a5ad54a",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/workers/a974c0ae-66c1-4643-9265-855434fee921/health",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/queues?project_id=fcd8bf41-c4b6-4f61-b9e1-256150b3b757",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/queues?project_id=fcd8bf41-c4b6-4f61-b9e1-256150b3b757",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/jobs?page=1&page_size=10",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/jobs?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/jobs?page=1&page_size=10",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/dead-letter-queue?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/queues/aa34897d-f85e-4947-8255-7a7421081a64/stats",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/jobs?page=1&page_size=100",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:8000/jobs/a7b99b03-9511-4d2d-a866-f52d2c670ee7/history",
+      "status": 200
+    }
+  ],
+  "console": [
+    {
+      "type": "debug",
+      "text": "[vite] connecting..."
+    },
+    {
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold"
+    },
+    {
+      "type": "debug",
+      "text": "[vite] connected."
+    }
+  ]
+}
